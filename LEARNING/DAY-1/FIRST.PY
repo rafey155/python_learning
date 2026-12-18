@@ -1,4 +1,9 @@
-import requests #here we have imported a packages which we install using PIP pip
+# # Ques - Take personal detials and print it 
+name = input("Enter your name : ")
+age = input ("Enter your age : ")
+gard = input ("Enter your graduation : ")
+res = input ("Enter your CGPA : ")
 
-response = requests.get("https://api.github.com")
-print(response.status_code)
+print ("my name is " + name + "and my age is " + age + "i have done" + gard + "and my score is 0" + res)
+
+
