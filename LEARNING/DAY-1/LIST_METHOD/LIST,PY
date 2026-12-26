@@ -1,0 +1,12 @@
+lis = ["rafey", "rafye", "rafye", "rafye", "rafye", "yaqoob", "btech", "cse", 2200100310]
+# mthods in list are as follow
+
+lis.append(2201012188)
+lis.extend(["python", "mern stack", "ai engineer"])
+lis.insert(0,"mohd")
+lis.remove("rafey")
+lis.pop()
+# lis.clear()
+# print(lis.index("btech"))
+
+print(lis.count("rafey"))
