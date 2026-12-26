@@ -8,5 +8,12 @@ lis.remove("rafey")
 lis.pop()
 # lis.clear()
 # print(lis.index("btech"))
-
 print(lis.count("rafey"))
+
+
+lis2 = [10, 20, 40, 30, 50, 30,]
+print(lis2.count(10))
+lis2.sort()
+print(lis2)
+lis2.reverse()
+print(lis2)
